@@ -10,6 +10,7 @@ EDA is the step where you actually understand a dataset before modelling — spo
 |---|---|
 | `EDA.ipynb` | NumPy fundamentals — array creation, `dtype`, `zeros`/`ones`/`empty`, `arange` vs `linspace`, random arrays |
 | `EDA3.ipynb` – `EDA7.ipynb` | Exploratory data analysis practice exercises |
+| `Assignment2_EDA_Code.ipynb` | EDA assignment — code submission |
 | `Untitled74.ipynb` | Additional practice notebook |
 
 ## 🛠️ Tools
@@ -36,5 +37,5 @@ The notebooks also open directly in **Google Colab** or **VS Code**.
 
 ## 👤 Author
 
-**Arya Yaligar** — 3rd-year BE, Artificial Intelligence & Machine Learning
+**Arya Yaligar** — BE, Artificial Intelligence & Machine Learning, Acharya Institute of Technology, Bengaluru
 [GitHub](https://github.com/arya123-sudo) · [LinkedIn](https://www.linkedin.com/in/arya-yaligar-ba15a2385)
